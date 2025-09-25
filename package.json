@@ -1,0 +1,28 @@
+{
+  "name": "youtube-music-player-ts",
+  "version": "1.0.0",
+  "description": "YouTube Music Player Automation in TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist screenshots downloads youtube_player.log"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "keywords": [
+    "youtube",
+    "automation",
+    "typescript",
+    "playwright"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
